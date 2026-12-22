@@ -1,0 +1,8 @@
+{
+  "name": "memento",
+  "owner": { "name": "Vibe Gifts" },
+  "description": "memento: leva o estado de uma tarefa para a próxima conversa do Claude Code.",
+  "plugins": [
+    { "name": "memento", "source": "./", "author": { "name": "Taian Carvalho" }, "description": "Faz o resumo de contexto guardar objetivo, aprovado, reprovado e onde parou, e leva o estado de uma tarefa para a próxima conversa." }
+  ]
+}
